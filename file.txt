@@ -1,2 +1,3 @@
 Learning Git
 Git is Awesome
+thease is are the new features
