@@ -3,3 +3,4 @@ Learning git
 This is a third line
 Edited from Github website
 Now i'll check this from my local repository
+Okay, now this is a second change for git fetch
